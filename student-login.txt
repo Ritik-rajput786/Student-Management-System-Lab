@@ -1,0 +1,7 @@
+Student Login Module
+
+Features:
+1. Student Email
+2. Password
+3. Login Button
+4. Authentication
